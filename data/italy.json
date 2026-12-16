@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:36:11Z",
+  "updated_at": "2026-12-16T10:12:27Z",
   "stocks": [
     {
       "ticker": "ENI",
@@ -19,10 +19,10 @@
       "market": "FTSE MIB",
       "sector": "Utilities",
       "ipo": 1999,
-      "mktCap": 99.2,
+      "mktCap": 98.2,
       "revenue": 88.1,
       "ytd": -1.4,
-      "price": 9.98,
+      "price": 9.9,
       "inv_slug": "enel"
     },
     {
